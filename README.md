@@ -99,6 +99,12 @@ Skript PyInstaller’ni mahalliy `.builddeps` papkasiga o‘rnatadi, dastur fayl
 
 Qo‘llanma manbasi [`oquv_qollanma.md`](oquv_qollanma.md) faylida. Uni o‘zgartirgandan so‘ng yangi o‘rnatuvchi yig‘ish kerak. O‘rnatilgan dasturda qo‘llanma faqat o‘qish uchun ko‘rsatiladi.
 
+## Litsenziya
+
+Loyiha manba kodi [MIT litsenziyasi](LICENSE) ostida tarqatiladi. Koddan foydalanish, uni o‘zgartirish va tarqatish mumkin; litsenziya matni hamda mualliflik huquqi haqidagi yozuv saqlanishi kerak. Dastur hech qanday kafolatsiz taqdim etiladi.
+
+O‘rnatuvchiga kiritilgan uchinchi tomon komponentlari o‘z litsenziyalariga ega.
+
 ---
 
 Galua Lab — chekli maydonlar arifmetikasini o‘rganish uchun yaratilgan o‘quv loyihasi.
